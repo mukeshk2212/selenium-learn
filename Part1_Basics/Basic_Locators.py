@@ -1,4 +1,4 @@
-#import webdriver module from selenium package
+# #import webdriver module from selenium package
 from selenium import webdriver
 import time
 
